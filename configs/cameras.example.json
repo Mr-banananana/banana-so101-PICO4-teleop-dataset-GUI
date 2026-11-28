@@ -1,0 +1,21 @@
+{
+  "_comment": "示例：相机源配置。实际使用 configs/cameras.json（已被 git 忽略），由 GUI 自动生成。kind=local 时 address 是 OpenCV 索引，kind=network 时是 http/rtsp 地址；capture_id 指向写进数据集的那一路。",
+  "version": 1,
+  "capture_id": "cam-front",
+  "sources": [
+    {
+      "id": "cam-front",
+      "name": "cam_front",
+      "kind": "local",
+      "address": "0",
+      "enabled": true
+    },
+    {
+      "id": "net-phone",
+      "name": "phone",
+      "kind": "network",
+      "address": "http://camera.local:8080/stream",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# GUI runtime deps. LeRobot is NOT pinned here on purpose: install the version
+# you train with (developed against lerobot==0.3.3 / dataset schema v2.1).
+#
+#   python -m pip install "lerobot[feetech]==0.3.3"   # feetech extra = real servo SDK
+#   python -m pip install -r requirements.txt
+#
+opencv-python>=4.8,<5
+numpy>=1.26,<3
+pyserial>=3.5,<4
+websockets>=12
+# Real-robot replay: lerobot.motors.feetech imports scservo_sdk.PacketHandler.
+# Installed by the [feetech] extra above; listed here so pip installs it too.
+feetech-servo-sdk>=1.0.0

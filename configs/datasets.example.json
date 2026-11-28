@@ -1,0 +1,15 @@
+{
+  "_comment": "示例：数据集列表。实际使用 configs/datasets.json（已被 git 忽略），由 GUI 自动维护。root 可写相对路径（相对项目根目录）。",
+  "version": 1,
+  "current": "data/demo",
+  "entries": [
+    {
+      "name": "demo",
+      "root": "data/demo",
+      "repo_id": "local/demo",
+      "task": "Pick up the small box and place it into the big box",
+      "fps": 30,
+      "obs_size": 480
+    }
+  ]
+}

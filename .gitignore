@@ -1,0 +1,26 @@
+# runtime state — local IPs, serial ports, session tokens, absolute paths
+configs/cameras.json
+configs/datasets.json
+configs/teleop.json
+configs/*session*.json
+python_path.txt
+data/
+artifacts/
+_trash/
+*.log
+*.apk
+*.token
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+.pytest_cache/
+.env
+.env.*
+
+# os noise
+.DS_Store
+Thumbs.db
+desktop.ini

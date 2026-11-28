@@ -1,0 +1,14 @@
+# Runtime deps for the browser capture GUI (scripts/capture_gui.py).
+#
+# LeRobot itself is intentionally NOT pinned here: install the version you
+# train with (this project was developed against lerobot==0.3.3 / dataset
+# schema v2.1). The GUI reads the schema version from each dataset's
+# meta/info.json and warns when the environment and the data disagree.
+#
+#   python -m pip install "lerobot==0.3.3"
+#   python -m pip install -r requirements-capture.txt
+#
+opencv-python>=4.8,<5
+numpy>=1.26,<3
+pyserial>=3.5,<4
+websockets>=12
